@@ -1,1 +1,1 @@
-Welcome to the note wiki!
+Welcome to Yo's notes on various things!
