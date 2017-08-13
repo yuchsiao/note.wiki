@@ -22,7 +22,7 @@ init = tf.variables_initializer([w])  # init = tf.variables_initializer(var_list
 
 ### Saving and Restoring
 
-```
+```python
 saver = tf.train.Saver()
 with tf.Session() as sess:
     sess.run(init)
