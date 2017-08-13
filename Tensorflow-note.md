@@ -38,3 +38,14 @@ with tf.Session() as sess:
     # No var init needed if all vars are restored.
     # If only partially, the rest vars need to be initialized.
 ```
+
+## Graph
+
+```python
+g = tf.get_default_graph()
+all_ops = g.get_operations()
+
+# Access the graph of an op
+x = tf.Variable(1)
+x.graph is 
+```
