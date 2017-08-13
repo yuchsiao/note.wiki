@@ -4,7 +4,7 @@
 ### Creation
 
 ```python
-w = tf.Variable(tf.zeros((2,3)), name='w')  # tf.Variable(tf_or_np_tensor, name='var_name')
+w = tf.Variable(tf.zeros((2,3)), name='w')  # tf.Variable(tf_np_tensor, name='var_name')
 ```
 
 ### Initialization
