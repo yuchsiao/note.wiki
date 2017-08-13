@@ -18,7 +18,23 @@ init = tf.variables_initializer([w])  # init = tf.variables_initializer(var_list
 # tf.initialize_all_variables()
 # tf.initialize_local_variables()
 # tf.initialize_variables([w])
-
 ```
 
+### Saving and Restoring
 
+```
+saver = tf.train.Saver()
+with tf.Session() as sess:
+    sess.run(init)
+    for epoch in range(n_epochs):
+        if epoch % 100 == 0:
+            ##Save a model
+            save_path = saver.save(sess, "/tmp/model.ckpt")
+     save_path = saver.save(sess, "/tmp/model_final.ckpt")
+        
+##Restore a model
+with tf.Session() as sess:
+    saver.restore(sess, "/tmp/model_final.ckpt")
+    # No var init needed if all vars are restored.
+    # If only partially, the rest vars need to be initialized.
+```
