@@ -44,8 +44,21 @@ with tf.Session() as sess:
 ```python
 g = tf.get_default_graph()
 all_ops = g.get_operations()
+```
 
-# Access the graph of an op
+### Interactive mode
+
+```python
+sess = tf.InteractiveSession()
+#...
+sess.close()
+
+tf.reset_default_graph()
+```
+
+### Access an op's graph
+
+```python
 x = tf.Variable(1)
-x.graph is 
+x.graph is tf.get_default_graph()
 ```
