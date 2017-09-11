@@ -38,6 +38,23 @@ with tf.Session() as sess:
     # No var init needed if all vars are restored.
     # If only partially, the rest vars need to be initialized.
 ```
+## TensorBoard
+
+Collecting data for TensorBoard is similar to a regular operator. There are currently four types: `audio`, `image`, `scalar`, `histogram`. 
+The `tensor_summary` seems not working at this moment (as of v1.1.0).
+
+Tips of using TensorBoard:
+
++ In graph construction AND after all ops defined
+  + Add the ops of interest to summary: `tf.summary.scalar("name", op)`
+  + Collect all summaries automatically: `merged = tf.summary.merge_all()`
+  + Set up file writer: `file_writer = tf.summary.FileWriter(logdir, tf.get_default_graph())`
++ In session
+  + Run `merged` with data feed: `summary_str = sess.run(merged, feed_dict={X: X_batch, y: y_batch})`
+  + Add summary to file writer: `file_writer.add_summary(summary_str, current_step_index)`
++ After session
+  + `file_writer.close()`
+
 
 ## Graph
 
