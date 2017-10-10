@@ -79,3 +79,21 @@ tf.reset_default_graph()
 x = tf.Variable(1)
 x.graph is tf.get_default_graph()
 ```
+
+## Device
+
+### Restrict memory allocation
+
+By default, Tensorflow allocates memory on all GPUs accessible to it on the same computer, even when the code only uses one card exclusively.
+Sometimes it is a convenient design, but more often, one may find it undesirable.
+
+There are two ways to address this issue: 1) restrict the usage to the designated GPUs only and 
+2) limit the memory to certain threshold.
+
+The following snippet makes `gpu:0` and `gpu:1` available to Tensorflow. Memory allocation will only happen on these two GPU cards.
+
+```python
+os.environ["CUDA_DEVICE_ORDER"] = "PCI_BUS_ID" # so the IDs match nvidia-smi
+os.environ["CUDA_VISIBLE_DEVICES"] = "0, 1" # "0, 1" for multiple
+
+```
