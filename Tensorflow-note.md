@@ -97,3 +97,20 @@ os.environ["CUDA_DEVICE_ORDER"] = "PCI_BUS_ID" # so the IDs match nvidia-smi
 os.environ["CUDA_VISIBLE_DEVICES"] = "0, 1" # "0, 1" for multiple
 
 ```
+
+## Debug
+
+Tensorflow allows to print internal information through `tf.Print`.
+`tf.Print` wraps printing info with `tf.op`.
+For instance, 
+
+```python
+class AttentionWrapper(rnn_cell.RNNCell):    
+    def call(self, inputs, state):
+        outputs, state = self._cell(inputs, state)
+        outputs = tf.Print(outputs, [tf.shape(inputs), tf.shape(states), tf.shape(outputs)])
+        return outputs, state
+```
+
+When receiving outputs from, say, `dynamic_rnn` being run, Tensorflow then prints the wrapped info: 
+`[tf.shape(inputs), tf.shape(states), tf.shape(outputs)]` in terminal (or server side on Jupyter notebook).
