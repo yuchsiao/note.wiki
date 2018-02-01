@@ -1,4 +1,14 @@
 
+## General
+
+Control gpu card visibility to TF
+
+```python
+import os
+os.environ["CUDA_VISIBLE_DEVICES"]="0, 1"
+```
+This will only allow TF to see /gpu:0 and /gpu:1
+
 ## Variable
 
 ### Creation
