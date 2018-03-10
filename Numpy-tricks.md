@@ -15,7 +15,9 @@
 #### 2-D row/column vector to 1-D vector
 
 ```python
->>> a.flatten()
+>>> a.flatten()  # flatten according to 'C' order
+[1 2 3]
+>>> a.squeeze()  # remove all dims with len 1
 [1 2 3]
 ```
 
