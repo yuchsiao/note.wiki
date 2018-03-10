@@ -49,4 +49,4 @@ def inds2one_hot(inds, num_classes):
 
 ## MISC
 
-+ Avoid using special values such as float('inf') if possible. It is easy to propagate to `nan` and cause unintended issues.
++ Avoid using special values such as `float('inf')` if possible. It is easy to propagate to `nan` and cause unintended issues.
