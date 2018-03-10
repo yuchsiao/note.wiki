@@ -27,4 +27,23 @@
 >>> subs = np.unravel_index(inds, dims)
 ```
 
+#### Index encoding to one-hot encoding
+
+```python
+def inds2one_hot(inds, num_classes):
+    dims = (inds.shape[0], num_classes)
+    one_hot = np.zeros(dims)
+    one_hot[range(dims[0]), inds] = 1
+    return one_hot
+
+>>> num_classes = 3
+>>> inds = np.array([0,1,2,1,2])
+>>> one_hot = inds2one_hot(inds, num_classes)
+
+[[ 1.  0.  0.]
+ [ 0.  1.  0.]
+ [ 0.  0.  1.]
+ [ 0.  1.  0.]
+ [ 0.  0.  1.]]
+```
 
