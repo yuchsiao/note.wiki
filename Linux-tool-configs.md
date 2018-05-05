@@ -33,6 +33,9 @@ bind -n M-x source-file ~/.tmux/broadcast-off
 bind C-g source-file ~/.tmux/gpu-box 
 
 set -ag terminal-overrides ',*:cud1=\E[1B'
+
+set-window-option -g automatic-rename off
+set-option -g allow-rename off
 ```
 
 .tmux/boardcast-on
@@ -88,7 +91,7 @@ send-keys -t 9 "gp10"
 ```sh
 syntax on
 
-colorscheme SerialExperimentsLain
+set t_Co=256
 colorscheme jellybeans
 
 filetype plugin indent on
@@ -100,3 +103,17 @@ set hlsearch
 hi Search guibg=Yellow guifg=Black ctermbg=Yellow ctermfg=Black
 ```
 
+# Squid Proxy
+
+- Install SquidMan on MacOS
+- Launch it and set port as 3128
+- Get on the remote box by reverse port forwarding
+    ```
+    ssh -R 3128:localhost:3128 user@host
+    ```
+- Set up global variables on the remote box
+    ```
+    export http_proxy="http://127.0.0.1:3128"
+    export https_proxy="https://127.0.0.1:3128"
+    export ftp_proxy="http://127.0.0.1:3128"
+    ```
