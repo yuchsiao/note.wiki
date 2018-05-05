@@ -117,3 +117,4 @@ hi Search guibg=Yellow guifg=Black ctermbg=Yellow ctermfg=Black
     export https_proxy="https://127.0.0.1:3128"
     export ftp_proxy="http://127.0.0.1:3128"
     ```
+  Note that `localhost` does not work in this case as it indicates looping itself without going out.
