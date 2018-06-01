@@ -20,3 +20,22 @@ def parse_args(args=None):
         args = parser.parse_args(args)
     return args
 ```
+
+# docstring
+
+```python
+def func(arg1, arg2, key1=val1):
+    """What this function is doing.
+    Blah
+
+    Args:
+
+
+    Returns:
+
+
+    TODO:
+    """ 
+
+
+```
