@@ -103,6 +103,25 @@ set hlsearch
 hi Search guibg=Yellow guifg=Black ctermbg=Yellow ctermfg=Black
 ```
 
+# git
+
+In `.gitconfig`,
+
+```sh
+[user]
+    name = Yo Hsiao
+    email = yuchung_hsiao@apple.com
+[push]
+    default = simple
+[color]
+    diff = auto
+    status = auto
+    branch = auto
+    interactive = auto
+    ui = true
+    pager = true
+```
+
 # Squid Proxy
 
 - Install SquidMan on MacOS
