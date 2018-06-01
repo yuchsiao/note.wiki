@@ -109,8 +109,8 @@ In `.gitconfig`,
 
 ```sh
 [user]
-    name = Yo Hsiao
-    email = yuchung_hsiao@apple.com
+    name = <full name>
+    email = <email>
 [push]
     default = simple
 [color]
