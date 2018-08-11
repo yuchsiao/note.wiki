@@ -33,3 +33,9 @@ model = pickle(open("model_file.pickle", 'rb))
 model['testabc']
 # returns a 300-dim numpy array
 ```
+
+### Reference
+
+* [Load binary](https://radimrehurek.com/gensim/models/fasttext.html#gensim.models.fasttext.FastText.load_fasttext_format)
+* [Load vec file](https://radimrehurek.com/gensim/models/keyedvectors.html#gensim.models.keyedvectors.Word2VecKeyedVectors.load_word2vec_format)
+* [StackOverflow](https://datascience.stackexchange.com/questions/20071/how-do-i-load-fasttext-pretrained-model-with-gensim)
