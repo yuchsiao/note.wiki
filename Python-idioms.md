@@ -57,5 +57,26 @@ def func(arg1, arg2, key1=val1):
     TODO:
     """ 
 
+```
+
+## sqlalchemy
+
+In Jupyter notebook for data analysis,
+
+
+```python
+import sqlalchemy
+import pandas as pd
+
+pd.set_option('display.max_columns', 500)
+
+URL = ""  # Server
+ENG = sqlalchemy.engine.create_engine(URL)
+CONN = ENG.connect()
+
+res = pd.read_sql("show databases", CONN)
+res
 
 ```
+
+
