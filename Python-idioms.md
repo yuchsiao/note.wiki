@@ -79,4 +79,11 @@ res
 
 ```
 
+## plotting
 
+### color cycle
+
+```python
+cmap = plt.get_cmap("tab10")
+plt.plot(data, color=cmap(1))
+```
