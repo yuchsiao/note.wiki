@@ -78,12 +78,17 @@ res = pd.read_sql("show databases", CONN)
 res
 
 ```
+# matplotlib.pyplot
 
-## plotting
-
-### color cycle
+## color cycle
 
 ```python
 cmap = plt.get_cmap("tab10")
 plt.plot(data, color=cmap(1))
+```
+
+## subplots
+
+```python
+fig, ax = plt.subplots(nrows=1, ncols=1, sharex=False, sharey=False, squeeze=True)
 ```
