@@ -39,7 +39,7 @@ set-option -g allow-rename off
 
 bind a send-prefix
 
-sete -sg escape-time 0
+set -sg escape-time 0
 ```
 
 .tmux/boardcast-on
