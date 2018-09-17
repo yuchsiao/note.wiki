@@ -36,6 +36,10 @@ set -ag terminal-overrides ',*:cud1=\E[1B'
 
 set-window-option -g automatic-rename off
 set-option -g allow-rename off
+
+bind a send-prefix
+
+sete -sg escape-time 0
 ```
 
 .tmux/boardcast-on
