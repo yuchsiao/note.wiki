@@ -21,7 +21,7 @@ model = joblib.load("model_file.joblib")
 import pickle
 pickle.dump(model, open("model_file.pickle", 'wb'))
 # Dumping takes 25 secs
-model = pickle.load(open("model_file.pickle", 'rb))
+model = pickle.load(open("model_file.pickle", 'rb'))
 # Loading takes 17 secs
 
 # Cannot successfully use FastText object's funcs save and load models
