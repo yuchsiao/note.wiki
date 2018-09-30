@@ -126,6 +126,15 @@ In `.gitconfig`,
     pager = true
 ```
 
+## .gitignore
+
+```
+**/__pycache__/
+**/.ipynb_checkpoints/
+**/*.swp
+**/.idea
+```
+
 # Squid Proxy
 
 - Install SquidMan on MacOS
