@@ -1,0 +1,49 @@
+# MFCC
+
+MFCC stands for Mel Frequency Cepstrum Coefficient. 
+It can be broken down into the following steps
+
+## Spectrogram
+
+Spectrogram is a set of frequency responses (via DFT) in log scale (power spectrum) that DFT is performed on a short time segment, usually 25 ms.
+(Some versions even use overlapping segments, e.g., every 10 ms with a time span 25 ms for each.) 
+After DFT for every time segment, the power spectrum over frequency is laid vertically in a chart, 
+while the time segment is plotted horizontally. 
+The resulting spectrogram chart is then a frequency-time chart.
+
+
+## Mel frequency filters
+
+Mel frequency filters are commonly referred to bio-inspired filter banks that are designed for capturing human speech recognition behaviors. 
+The human sensors are not linear or not uniform in the frequency domain, hence the design of Mel filters.
+Mel filters are a set of semi-log (?) overlapping triangular filters, usually 26 filters in total.
+
+
+## Cepstrum
+
+Ceptrum is the envelope (i.e., the low frequency part) of the power spectrum. 
+It is known that the low frequency envelope of power spectrum is associated human speech recognition.
+It is computed by `IDFT(low-pass(DFT(power spectrum)))`.
+
+
+## Coefficients 
+
+The cofficients of ceptrum (usually 13 coefficients).
+
+
+## Overall 
+
+MFCC is obtained by 
+
+1. Compute the spectrogram of the time sequence.
+2. For each segment (and the output of each Mel filter?), compute the ceptrum of each segment.
+3. Take the coefficients
+
+
+# EM algorithm
+
+## For HMM
+
+It is often referred to as the Baum-Welch algorithm.
+
+## For GMM
