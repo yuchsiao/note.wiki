@@ -14,7 +14,7 @@ The resulting spectrogram chart is then a frequency-time chart.
 
 ## Mel frequency filters
 
-Mel frequency filters are commonly referred to bio-inspired filter banks that are designed for capturing human speech recognition behaviors. 
+Mel frequency filters are commonly referred to bio-inspired filter banks that are designed for capturing human ear perception behaviors. 
 The human sensors are not linear or not uniform in the frequency domain, hence the design of Mel filters.
 Mel filters are a set of semi-log (?) overlapping triangular filters, usually 26 filters in total.
 
