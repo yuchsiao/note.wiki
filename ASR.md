@@ -44,6 +44,8 @@ MFCC is obtained by
 
 * [Speech Processing for Machine Learning: Filter banks, Mel-Frequency Cepstral Coefficients (MFCCs) and What's In-Between](https://haythamfayek.com/2016/04/21/speech-processing-for-machine-learning.html)
 * [Ceptral Analysis](http://research.cs.tamu.edu/prism/lectures/sp/l9.pdf)
+* [Deep Neural Network acoustic models for ASR](https://tspace.library.utoronto.ca/bitstream/1807/44123/1/Mohamed_Abdel-rahman_201406_PhD_thesis.pdf)
+
 
 # EM algorithm
 
@@ -52,3 +54,7 @@ MFCC is obtained by
 It is often referred to as the Baum-Welch algorithm.
 
 ## For GMM
+
+See [Gaussian Mixture Model (GMM)
+using Expectation Maximization
+(EM) Technique](http://www.cse.iitm.ac.in/~vplab/courses/DVP/PDF/gmm.pdf)
