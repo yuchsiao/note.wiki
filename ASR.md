@@ -36,12 +36,14 @@ The cofficients of ceptrum (usually 13 coefficients).
 MFCC is obtained by 
 
 1. Compute the spectrogram of the time sequence.
-2. For each segment (and the output of each Mel filter?), compute the ceptrum of each segment.
+2. For each frame, compute the ceptrum.
+3. Pass the ceptrum to the Mel filter bank
 3. Take the coefficients
 
 ## Ref
 
 [Speech Processing for Machine Learning: Filter banks, Mel-Frequency Cepstral Coefficients (MFCCs) and What's In-Between](https://haythamfayek.com/2016/04/21/speech-processing-for-machine-learning.html)
+[Ceptral Analysis](http://research.cs.tamu.edu/prism/lectures/sp/l9.pdf)
 
 # EM algorithm
 
