@@ -42,8 +42,8 @@ MFCC is obtained by
 
 ## Ref
 
-[Speech Processing for Machine Learning: Filter banks, Mel-Frequency Cepstral Coefficients (MFCCs) and What's In-Between](https://haythamfayek.com/2016/04/21/speech-processing-for-machine-learning.html)
-[Ceptral Analysis](http://research.cs.tamu.edu/prism/lectures/sp/l9.pdf)
+* [Speech Processing for Machine Learning: Filter banks, Mel-Frequency Cepstral Coefficients (MFCCs) and What's In-Between](https://haythamfayek.com/2016/04/21/speech-processing-for-machine-learning.html)
+* [Ceptral Analysis](http://research.cs.tamu.edu/prism/lectures/sp/l9.pdf)
 
 # EM algorithm
 
