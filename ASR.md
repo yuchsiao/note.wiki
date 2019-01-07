@@ -39,6 +39,9 @@ MFCC is obtained by
 2. For each segment (and the output of each Mel filter?), compute the ceptrum of each segment.
 3. Take the coefficients
 
+## Ref
+
+[Speech Processing for Machine Learning: Filter banks, Mel-Frequency Cepstral Coefficients (MFCCs) and What's In-Between](https://haythamfayek.com/2016/04/21/speech-processing-for-machine-learning.html)
 
 # EM algorithm
 
