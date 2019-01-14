@@ -2,6 +2,10 @@
 
 # DP
 
+* knapsack
+* split array
+* string
+
 # Tree
 
 ## DFS
