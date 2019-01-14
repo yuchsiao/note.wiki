@@ -10,6 +10,8 @@
 * inorder: it, rec
 * postorder: it, rec
 
+* Applications: [582](https://leetcode.com/problems/kill-process/description/), 
+
 ## BFS
 
 * queue
