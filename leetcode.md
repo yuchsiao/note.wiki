@@ -2,9 +2,14 @@
 
 # DP
 
-* knapsack
+* 0/1 knapsack: [805](https://leetcode.com/problems/split-array-with-same-average/description/)
 * split array
 * string
+
+# Combinatorics
+
+* Permutation
+* Combination
 
 # Tree
 
