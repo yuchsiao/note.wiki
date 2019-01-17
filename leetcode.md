@@ -1,4 +1,10 @@
+# Sorting
+
 # Binary search
+
+* basic: [704](https://leetcode.com/problems/binary-search/description/)
+* insert idx: [35](https://leetcode.com/problems/search-insert-position/description/)
+* closest: [35](https://leetcode.com/problems/search-insert-position/description/),
 
 # DP
 
