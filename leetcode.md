@@ -5,12 +5,13 @@
 * basic: [704](https://leetcode.com/problems/binary-search/description/)
 * insert idx: [35](https://leetcode.com/problems/search-insert-position/description/)
 * closest: [35](https://leetcode.com/problems/search-insert-position/description/),
+* two arrays: median-of-two-arrays(5)
 
 # DP
 
 * 0/1 knapsack: [805](https://leetcode.com/problems/split-array-with-same-average/description/)
 * split array
-* string
+* string: reg-exp (10)
 
 # Combinatorics
 
