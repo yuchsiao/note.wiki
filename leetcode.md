@@ -5,7 +5,7 @@
 * basic: [704](https://leetcode.com/problems/binary-search/description/)
 * insert idx: [35](https://leetcode.com/problems/search-insert-position/description/)
 * closest: [35](https://leetcode.com/problems/search-insert-position/description/),
-* two arrays: median-of-two-arrays(5)
+* two arrays: median-of-two-arrays (5)
 
 # DP
 
