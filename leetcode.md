@@ -16,7 +16,7 @@
 # Combinatorics
 
 * Permutation
-* Combination: 17. Letter Combinations of a Phone Number
+* Combination: 17. Letter Combinations of a Phone Number, 22. Generate Parentheses
 
 # Tree
 
@@ -46,4 +46,4 @@
 
 # Linked List
 
-* 19. Remove Nth Node From End of List
+* 19. Remove Nth Node From End of List, 21. Merge Two Sorted Lists, 23. Merge k Sorted Lists, 24. Swap Nodes in Pairs, 24. Swap Nodes in Pairs
