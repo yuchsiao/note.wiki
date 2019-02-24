@@ -16,7 +16,7 @@
 # Combinatorics
 
 * Permutation
-* Combination
+* Combination: 17. Letter Combinations of a Phone Number
 
 # Tree
 
@@ -30,6 +30,8 @@
 
 ## BFS
 
+* 17. Letter Combinations of a Phone Number
+
 * queue
 
 
@@ -37,3 +39,11 @@
 
 * BFS
 * DFS
+
+# Two pointers
+
+* Container: 11. Container With Most Water, 15. 3Sum, 16. 3Sum Closest, 19. Remove Nth Node From End of List
+
+# Linked List
+
+* 19. Remove Nth Node From End of List
