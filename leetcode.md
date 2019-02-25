@@ -15,7 +15,7 @@
 
 # Combinatorics
 
-* Permutation
+* Permutation: 31. Next Permutation, 
 * Combination: 17. Letter Combinations of a Phone Number, 22. Generate Parentheses
 
 # Tree
@@ -42,8 +42,12 @@
 
 # Two pointers
 
-* Container: 11. Container With Most Water, 15. 3Sum, 16. 3Sum Closest, 19. Remove Nth Node From End of List
+* Container: 11. Container With Most Water, 15. 3Sum, 16. 3Sum Closest, 19. Remove Nth Node From End of List, 26. Remove Duplicates from Sorted Array, 27. Remove Element
 
 # Linked List
 
-* 19. Remove Nth Node From End of List, 21. Merge Two Sorted Lists, 23. Merge k Sorted Lists, 24. Swap Nodes in Pairs, 24. Swap Nodes in Pairs
+* 19. Remove Nth Node From End of List, 21. Merge Two Sorted Lists, 23. Merge k Sorted Lists, 24. Swap Nodes in Pairs, 24. Swap Nodes in Pairs, 25. Reverse Nodes in k-Group, 
+
+# Tricks
+
+* 29. Divide Two Integers, 30.* Substring with Concatenation of All Words, 
