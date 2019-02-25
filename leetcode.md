@@ -4,14 +4,16 @@
 
 * basic: [704](https://leetcode.com/problems/binary-search/description/)
 * insert idx: [35](https://leetcode.com/problems/search-insert-position/description/)
-* closest: [35](https://leetcode.com/problems/search-insert-position/description/),
+* closest: [35](https://leetcode.com/problems/search-insert-position/description/), 34.* Find First and Last Position of Element in Sorted Array
 * two arrays: median-of-two-arrays (5)
+* rotated: 33.* Search in Rotated Sorted Array
 
 # DP
 
 * 0/1 knapsack: [805](https://leetcode.com/problems/split-array-with-same-average/description/)
 * split array
-* string: reg-exp (10)
+* string: 10. reg-exp
+* others: 32. Longest Valid Parentheses
 
 # Combinatorics
 
