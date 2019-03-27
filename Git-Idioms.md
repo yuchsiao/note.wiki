@@ -1,6 +1,6 @@
-# Git Idioms
+# File Level
 
-## Revert a file
+## Revert a file to the previous check-in
 
 ```sh
 git checkout -- filename
