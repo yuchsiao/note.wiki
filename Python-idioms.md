@@ -94,3 +94,13 @@ plt.plot(data, color=cmap(1))
 ```python
 fig, ax = plt.subplots(nrows=1, ncols=1, sharex=False, sharey=False, squeeze=True)
 ```
+
+## Jupyter notebook kernel
+
+```python
+conda create --name py3-ml python=3.6
+conda install ipykernel
+
+source activate py3-ml # or conda activate py3-ml
+python -m ipykernel install --user --name py3-ml
+```
