@@ -9,13 +9,12 @@ def parse_args(args=None):
         formatter_class=argparse.ArgumentDefaultsHelpFormatter
     )
 
-    parser.add_argument("--type", help="type (default: %(default)s)", choices=["toto","titi"], default="toto")
+    parser.add_argument(
+        "--type", choices=["toto","titi"], default="toto",
+        help="type (default: %(default)s)"
+    )
 
-    if args is None:
-        args = parser.parse_args()
-    else:
-        args = parser.parse_args(args)
-    return args
+    return parser.parse_args()
 ```
 
 # logging
