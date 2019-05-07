@@ -107,6 +107,14 @@ set hlsearch
 hi Search guibg=Yellow guifg=Black ctermbg=Yellow ctermfg=Black
 ```
 
+For the jellybeans color theme,
+
+```
+mkdir -p ~/.vim/colors
+cd ~/.vim/colors
+curl -O https://raw.githubusercontent.com/nanotech/jellybeans.vim/master/colors/jellybeans.vim
+```
+
 # git
 
 In `.gitconfig`,
