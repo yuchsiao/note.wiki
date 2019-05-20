@@ -118,3 +118,15 @@ conda install ipykernel
 source activate py3-ml # or conda activate py3-ml
 python -m ipykernel install --user --name py3-ml
 ```
+
+## Reload module
+
+```python
+# For Python 3.2 and 3.3
+import importlib
+importlib.reload(module_name)
+
+# For Python 3.4+
+import imp
+imp.reload(module_name)
+```
