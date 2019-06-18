@@ -20,6 +20,8 @@
     ```
     (env)$ conda install ipykernel
     (env)$ python -m ipykernel install --user --name env --display-name "<your_env_whatever_name)"
+    (env)$ python -m ipykernel install
     ```
+  The last command is to fix potential problems.
 
 
