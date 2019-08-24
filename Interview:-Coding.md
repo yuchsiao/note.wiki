@@ -1,23 +1,30 @@
-* Array
+Array
 	* Binary search
 		* Exact item
 		* Closest item
 	* Two pointers
 		* Linear array
 			* Two paths (forward and backward)
-		* 	Cyclic array
+		* Cyclic array
 			* Fast and slow pointers
 	* Sorting
 	* Stack
 	* Queue
 	* Priority queue (Heap)
+	* Complete tree
 * Linked list
+	* Linear
+	* Cyclic
+		* Two pointers
 * Tree
-	* Traversal
+	* Traversal (recursive and non-recursive)
+		* Pre-, in-, post-order
 	* Search
 		* Exact item
 		* Closest item
-	* Trie 
+	* Trie
+	* % Balanced tree
+		* % 2-3 tree, red-black tree 
 * String
 	* DP
 * Combinatorics
@@ -31,3 +38,9 @@
 	* BFS
 	* DFS
 	* On 2d arrays
+	* Topological sort
+	* Convert to trees
+	* % Minimal spanning tree
+	* % Shortest path
+		* % Dijkstra
+		* % Bellman-Ford
