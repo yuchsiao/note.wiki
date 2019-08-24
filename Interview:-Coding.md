@@ -1,3 +1,5 @@
+%: For the concept only
+
 * Array
 	* Binary search
 		* Exact item
