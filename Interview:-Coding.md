@@ -1,4 +1,4 @@
-Array
+* Array
 	* Binary search
 		* Exact item
 		* Closest item
@@ -44,3 +44,6 @@ Array
 	* % Shortest path
 		* % Dijkstra
 		* % Bellman-Ford
+* Math general
+	* Euclidean method
+	* GCD
