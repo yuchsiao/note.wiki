@@ -1,3 +1,7 @@
+# Code interview topics
+#interview
+
+
 * Array
 	* Binary search
 		* Exact item
@@ -11,6 +15,7 @@
 	* Stack
 	* Queue
 	* Priority queue (Heap)
+* Linked list
 * Tree
 	* Traversal
 	* Search
@@ -19,7 +24,7 @@
 	* Trie 
 * String
 	* DP
-* Combinatorial
+* Combinatorics
 	* Permutation
 		* All
 		* Next item
