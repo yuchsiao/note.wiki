@@ -1,7 +1,3 @@
-# Code interview topics
-#interview
-
-
 * Array
 	* Binary search
 		* Exact item
