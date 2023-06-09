@@ -10,6 +10,9 @@ pip install transformers
 ## MPT
 
 ```sh
+sudo apt install python3-packaging
+
+
 pip install -r requirements.txt
 
 ```
