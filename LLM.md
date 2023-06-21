@@ -1,10 +1,10 @@
 ## Base
 
 ```sh
-pip install scikit-learn
+pip install scikit-learn matplotlib
 # pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
 pip install --pre torch torchvision torchaudio --index-url https://download.pytorch.org/whl/nightly/cu121
-pip install transformers
+pip install transformers datasets
 ```
 
 ## MPT
