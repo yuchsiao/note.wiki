@@ -1,3 +1,10 @@
+# Jupyter notebook kernel
+
+```python
+conda install jupyter nb_conda ipykernel -y
+python -m ipykernel install --user --name <kernel_name>
+```
+
 
 
 # args
