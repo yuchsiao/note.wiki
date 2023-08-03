@@ -1,11 +1,25 @@
+# `requirements.txt`
+
+```
+torch --index-url https://download.pytorch.org/whl/cu118
+datasets
+transformers
+accelerate
+matplotlib
+scikit-learn
+tensorboard
+marisa_trie
+jupyter
+nb_conda
+ipykernel
+```
+
 # Jupyter notebook kernel
 
 ```python
 conda install jupyter nb_conda ipykernel -y
 python -m ipykernel install --user --name <kernel_name>
 ```
-
-
 
 # args
 
