@@ -76,3 +76,25 @@ trainer = transformers.Trainer(
     eval_dataset=eval_set,
     tokenizer=tokenizer)
 ```
+
+# Constrained decoding
+
+```py
+def build_prefix_allowed_tokens_fn(allowed_sequences):
+    """Returns a function that provides next allowed tokens based on the prefix `seq`."""
+    t = trie.MarisaTrie(allowed_sequences)
+    
+    def fn(unused_batch_id, seq):
+        return t.get(seq)
+    
+    return fn
+
+
+allowed_sequences = [[0] + tokenizer.encode(x) for x in class_text_map.values()]
+batch_outs = model.generate(
+    input_ids=batch_input_ids, 
+    attention_mask=batch_attention_mask, 
+    max_length=max_decoding_length,
+    prefix_allowed_tokens_fn=build_prefix_allowed_tokens_fn(allowed_sequences),
+)
+```
