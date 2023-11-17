@@ -1,6 +1,6 @@
 ## Conda kernels for Jupyter notebook
 
-#### This works for Jupyter 4.4.0
+### This works for Jupyter 4.4.0
 
 + Activate conda env
     ```
@@ -24,4 +24,14 @@
     ```
   The last command is to fix potential problems.
 
+### Pandas
 
+```py
+# Show all columns of a DataFrame
+pd.set_option('display.max_columns', None)
+pd.reset_option(“max_columns”)
+
+# Show full column width.
+pd.set_option(“max_colwidth”, None)
+pd.reset_option(“max_colwidth”)
+```
