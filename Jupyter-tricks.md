@@ -86,4 +86,27 @@ from sklearn.metrics import (precision_recall_curve,
                              PrecisionRecallDisplay)
 precision, recall, _ = precision_recall_curve(y_test, predictions)
 disp = PrecisionRecallDisplay(precision=precision, recall=recall)
+
+# Featurization
+def featurize(df, prefix='f'):
+    df = pd.get_dummies(data=df, prefix=prefix, columns=[
+        'zipcode', 'cancellation_policy', 'property_type', 'room_type', 'bed_type', 'host_neighbourhood'])
+    cols_iden = [
+        'review_scores_rating', 'review_scores_accuracy', 'review_scores_cleanliness', 'review_scores_checkin', 'review_scores_communication',
+        'review_scores_location', 'review_scores_value', 'reviews_per_month', 'accommodates', 'bathrooms', 'bedrooms', 'beds', 'host_listings_count']
+    cols_bool = [
+        'requires_license', 'require_guest_profile_picture', 'require_guest_phone_verification']
+    df = append_columns(df, cols_iden)
+    df = append_columns(df, cols_bool, map_fn=s2b)
+    
+    # impute
+    for col in cols_iden:
+        col = f'{prefix}_{col}'
+        df[col] = df[col].fillna(df[col].median())
+    for col in cols_bool:
+        col = f'{prefix}_{col}'
+        df[col] = df[col].fillna(0)
+        
+    df['y'] = pd.qcut(df.price_fp, q=10, labels=False)
+    return df
 ```
