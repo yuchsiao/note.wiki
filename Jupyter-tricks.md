@@ -52,7 +52,6 @@ df.isnull()
 df[srs] = df[srs].fillna(df[srs].median())
 
 # Plot feature importance
-
 def plot_feature_importance(model, top_k):
     feature_importance = model.feature_importances_
     sorted_idx = np.argsort(feature_importance)[-top_k:]
@@ -61,5 +60,10 @@ def plot_feature_importance(model, top_k):
     plt.yticks(range(len(sorted_idx)), model.feature_names_in_[sorted_idx])
     plt.title('Feature Importance')
 
+# Pair plot
+pd.plotting.scatter_matrix(df_lst[['latitude', 'longitude']])
 
+# Sentiment analysis
+from transformers import pipeline
+sentiment_pipeline = pipeline("sentiment-analysis")
 ```
