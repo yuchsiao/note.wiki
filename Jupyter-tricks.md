@@ -34,4 +34,8 @@ pd.reset_option(“max_columns”)
 # Show full column width.
 pd.set_option(“max_colwidth”, None)
 pd.reset_option(“max_colwidth”)
+
+train, validate, test = \
+    np.split(df.sample(frac=1, random_state=42), 
+    [int(.6*len(df)), int(.8*len(df))])
 ```
