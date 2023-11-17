@@ -38,4 +38,28 @@ pd.reset_option(“max_colwidth”)
 train, validate, test = \
     np.split(df.sample(frac=1, random_state=42), 
     [int(.6*len(df)), int(.8*len(df))])
+
+# Quantize
+new_series = pd.qcut(series, q=4, labels=False)
+new_series = pd.qcut(series, bins=10)
+
+# One-hot encoding
+df = pd.get_dummies(data=df, prefix='f', columns=[...])
+
+# na processing
+df.dropna
+df.isnull()
+df[srs] = df[srs].fillna(df[srs].median())
+
+# Plot feature importance
+
+def plot_feature_importance(model, top_k):
+    feature_importance = model.feature_importances_
+    sorted_idx = np.argsort(feature_importance)[-top_k:]
+    fig = plt.figure(figsize=(6, 12))
+    plt.barh(range(len(sorted_idx)), feature_importance[sorted_idx], align='center')
+    plt.yticks(range(len(sorted_idx)), model.feature_names_in_[sorted_idx])
+    plt.title('Feature Importance')
+
+
 ```
