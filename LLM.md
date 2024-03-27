@@ -10,10 +10,13 @@ pip install transformers datasets accelerate
 
 conda
 ```sh
-conda install conda-forge::scikit-learn conda-forge::matplotlib
-conda install pytorch torchvision torchaudio pytorch-cuda=12.1 -c pytorch -c nvidia
-conda install conda-forge::transformers conda-forge::datasets conda-forge::accelerate
+conda install nvidia/label/cuda-12.4.0::cuda-nvcc -y
+
+conda install conda-forge::scikit-learn conda-forge::matplotlib -y
+conda install pytorch torchvision torchaudio pytorch-cuda=12.1 -c pytorch -c nvidia -y
+conda install conda-forge::transformers conda-forge::datasets conda-forge::accelerate conda-forge::evaluate -y
 ```
+
 
 ## MPT
 
