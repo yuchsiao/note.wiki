@@ -19,7 +19,7 @@ conda install conda-forge::transformers conda-forge::datasets conda-forge::accel
 conda install conda-forge::bitsandbytes -y
 
 pip install flash-attn --no-build-isolation
-
+pip install trl
 ```
 
 
