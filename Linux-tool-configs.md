@@ -160,3 +160,19 @@ In `.gitconfig`,
     export ftp_proxy="http://127.0.0.1:3128"
     ```
   Note that `localhost` does not work in this case as it indicates looping itself without going out.
+
+# Boshiamy input method
+
+Use fcitx. On ubuntu.
+
+```sh
+sudo apt install fcitx-libs-dev
+
+git clone https://github.com/fcitx/fcitx5-table-extra.git
+cd fcitx5-table-extra
+mkdir build
+cd build
+cmake ..
+cmake --build .
+sudo cp tables/boshiamy.* /usr/share/fcitx/table/
+```
