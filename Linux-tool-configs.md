@@ -166,6 +166,9 @@ curl -O https://raw.githubusercontent.com/nanotech/jellybeans.vim/master/colors/
     # list branches sorted by last modified
     b = "!git for-each-ref --sort='-authordate' --format='%(authordate)%09%(objectname:short)%09%(refname)' refs/heads | sed -e 's-refs/heads/--'"
 
+    # delete already merged branches
+    bd = "!git branch | grep -v main | xargs git branch -d"
+
     # list aliases
     la = "!git config -l | grep alias | cut -c 7-"
 ```
