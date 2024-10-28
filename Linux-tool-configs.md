@@ -104,6 +104,7 @@ filetype plugin indent on
 set tabstop=4
 set shiftwidth=4
 set expandtab
+set backspace=indent,eol,start
 
 set hlsearch
 hi Search guibg=Yellow guifg=Black ctermbg=Yellow ctermfg=Black
