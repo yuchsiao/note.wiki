@@ -16,3 +16,9 @@ It shows
 Name          Status  User     File
 postgresql@17 started <> ~/Library/LaunchAgents/homebrew.mxcl.postgresql@17.plist
 ```
+
+To stop:
+
+```sh
+$ brew services stop postgresql@17
+```
