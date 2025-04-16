@@ -38,6 +38,14 @@ def parse_args(args=None):
     return parser.parse_args()
 ```
 
+# Use of poetry and jupyter
+
+```python
+source ./venv/bin/activate
+python -m jupyter lab
+```
+
+
 # logging
 
 ```python
